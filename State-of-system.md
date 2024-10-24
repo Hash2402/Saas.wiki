@@ -1,9 +1,4 @@
 
-#### 4. state-of-system.md
-
-```markdown
-# State of the System
-
 ## Current Status
 
 The Image Label Detection Application is fully functional. Users can upload images and receive label detection results in real-time.
